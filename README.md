@@ -6,8 +6,11 @@ Este é um servidor MCP (Model Context Protocol) para integração com o ClickUp
 
 - **get_workspaces**: Lista todos os workspaces (teams) disponíveis.
 - **get_spaces**: Lista os espaços em um workspace.
-- **get_tasks**: Lista tarefas de uma lista específica.
-- **create_task**: Cria uma nova tarefa.
+- **get_folders**: Lista as pastas dentro de um espaço.
+- **get_lists**: Lista as listas dentro de uma pasta ou espaço.
+- **get_tasks**: Lista tarefas de uma lista, pasta ou espaço.
+- **create_task**: Cria uma nova tarefa com opções detalhadas:
+  - Campos: `list_id` (obrigatório), `name` (obrigatório), `description`, `assignees` (IDs de usuários), `tags`, `status`, `priority`, `due_date`, `start_date`, `time_estimate`, `parent` (para subtarefas), `custom_fields`.
 
 ## Pré-requisitos
 
